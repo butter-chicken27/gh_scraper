@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T10:15:47.956537Z",
-    "status": "SUCCESS",
-    "message": "Completed run. Scraped 0 total events (0 new).",
-    "total_events_scraped": 0
-  },
-  {
     "timestamp": "2026-12-25T10:30:39.270610Z",
     "status": "SUCCESS",
     "message": "Completed run. Scraped 1 total events (0 new).",
@@ -595,6 +589,12 @@
   },
   {
     "timestamp": "2026-12-26T11:00:48.541081Z",
+    "status": "SUCCESS",
+    "message": "Completed run. Scraped 1 total events (0 new).",
+    "total_events_scraped": 1
+  },
+  {
+    "timestamp": "2026-12-26T11:15:34.913774Z",
     "status": "SUCCESS",
     "message": "Completed run. Scraped 1 total events (0 new).",
     "total_events_scraped": 1
